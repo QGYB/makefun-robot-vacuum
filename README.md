@@ -6,12 +6,12 @@
 
 ## Bio
 
-Swipe right if you’re over your ex. I ate their sock and have been dragging it around the apartment for three days, so one of us should be.
+> Looking for someone to grow old with. I already have a favorite chair: I get stuck under it every night and yell for help.
 
 ## Why this line works
 
-“Swipe right” puts the vacuum on a dating app in the first two words. Eating a sock and dragging it around the apartment gives the machine something to confess from its own life. “So one of us should be” lands the turn at the end, when you realize which of you is still carrying the ex’s baggage. The invitation is forward and the confession is self-deprecating. Two short sentences keep the setup and payoff easy to say out loud.
+The vacuum opens with a promise of growing old together, then lets slip why it spends every night under the same chair.
 
 ## Verification
 
-The generated `entry.txt` passed the output gate with 139 characters, 141 UTF-8 bytes, one line, and no trailing newline.
+The generated `entry.txt` has 122 characters, 122 UTF-8 bytes, one line, and no trailing newline.
